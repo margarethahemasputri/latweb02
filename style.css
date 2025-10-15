@@ -1,0 +1,47 @@
+/* KOTAK LUAR */
+.form-box {
+    width: 400px;
+    border: 2px solid black;
+    padding: 10px;
+    margin: 50px auto;
+    font-family: Arial, sans-serif;
+  }
+  
+  /* JARAK KOTAK INPUT DAN JUDUL */
+  .form-isi {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 15px;
+  }
+  
+  input, textarea {
+    margin-left: -20px; /* nilai negatif geser ke kiri */
+  } 
+
+  /* JUDUL YANG DIKIRI */
+  label {
+    width: 90px;
+    text-align: left;
+    margin-right: 10px;
+    font-family: "Times New Roman", serif;
+  }
+  
+  /* KOTAK INPUT */
+  input {
+    flex: 1;
+    padding: 4px;
+    border: 1px solid #555;
+    box-sizing: border-box;
+  }
+  
+  /* KOTAK ADDRESS */
+  textarea {
+    flex: 1;
+    border: 1px solid #555;
+    padding: 4px;
+    font-family: monospace;
+    resize: vertical;
+    overflow-y: scroll;  
+    overflow-x: hidden;
+  }
+  
